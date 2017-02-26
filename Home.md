@@ -2,9 +2,13 @@ This is my ROS study repository for ros_control + MoveIt! for RealRobot implemen
 
 # Prerequire
 `sudo apt-get install ros-kinetic-desktop-full`
+
 `sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers`
+
 `sudo apt-get install ros-kinetic-joint-state-publisher`# This install is not required for running trobo_control node.
+
 `sudo apt-get install ros-kinetic-robot-state-publisher`# This install is not required for running trobo_control node.
+
 `sudo apt-get install ros-kinetic-moveit` # This install is not required for running trobo_control node.
 
 # Command
