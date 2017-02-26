@@ -13,9 +13,13 @@ This is my ROS study repository for ros_control + MoveIt! for RealRobot implemen
 
 # Command
 `git clone https://github.com/Blue-Crescent/minimum_ros_control_moveit.git`
+
 `catkinmake`
+
 `roslaunch minimum_ros_control trobo_world.launch` # This launch file is running by remote robot with tiny CPU machine.
+
 `roslaunch moveit_trobo demo_trobo.launch` # This launch file is running by PC with complex calculation.
+
 ![rviz](wiki/screenshot/out.gif)
 ![rqt_graph](wiki/screenshot/graph.png)
 
