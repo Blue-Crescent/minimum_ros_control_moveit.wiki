@@ -12,22 +12,26 @@ This is my ROS study repository for ros_control + MoveIt! for RealRobot implemen
 `sudo apt-get install ros-kinetic-moveit` # This install is not required for running trobo_control node.
 
 # Command
-## Remote Robot with tiny CPU
-`git clone https://github.com/Blue-Crescent/minimum_ros_control_moveit.git`
-
-`catkinmake`
-
-`roslaunch minimum_ros_control trobo_world.launch` 
-This launch file is running trobo control node.
-
 ## Host PC
 `git clone https://github.com/Blue-Crescent/minimum_ros_control_moveit.git`
 
 `catkinmake`
 
+`export ROS_IP=192.168.179.9`
+
 `roslaunch moveit_trobo demo_trobo.launch` 
 
 
+## Remote Robot with tiny CPU
+`git clone https://github.com/Blue-Crescent/minimum_ros_control_moveit.git`
+
+`catkinmake`
+
+`export ROS_IP=192.168.179.27`
+
+`export ROS_MASTER_URI=http://192.168.179.9:11311/`
+
+`roslaunch minimum_ros_control trobo_world.launch` 
 
 ## Sample
 
