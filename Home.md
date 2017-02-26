@@ -19,6 +19,8 @@ This is my ROS study repository for ros_control + MoveIt! for RealRobot implemen
 
 `export ROS_IP=192.168.179.9`
 
+`roscore`
+
 `roslaunch moveit_trobo demo_trobo.launch` 
 
 
