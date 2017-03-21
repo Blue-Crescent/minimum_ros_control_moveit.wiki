@@ -37,8 +37,8 @@ This is my ROS study repository for ros_control + MoveIt! for RealRobot implemen
 
 ## Sample
 
-Right side console output is ssh connection to tiny CPU robot.
-Moveit and Rviz are runnning by Host PC.
+Console No.1 is runnning on tiny CPU robot (virtually). 
+Moveit and Rviz are runnning by Host PC (Console No.0, No.2).
 
 ![rviz](wiki/screenshot/out.gif)
 ![rqt_graph](wiki/screenshot/rosgraph.png)
