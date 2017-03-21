@@ -43,6 +43,9 @@ Moveit and Rviz are runnning by Host PC.
 ![rviz](wiki/screenshot/out.gif)
 ![rqt_graph](wiki/screenshot/graph.png)
 
+## Planning and Excecution sample
+rosrun moveit_trobo_commander command.py
+rosrun moveit_trobo_commander command2.py
 
 I'm Japanese. 
 Sorry for inconvenience to you if my first github commit is in your way..
