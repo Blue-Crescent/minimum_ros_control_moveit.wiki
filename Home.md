@@ -41,7 +41,7 @@ Right side console output is ssh connection to tiny CPU robot.
 Moveit and Rviz are runnning by Host PC.
 
 ![rviz](wiki/screenshot/out.gif)
-![rqt_graph](wiki/screenshot/graph.png)
+![rqt_graph](wiki/screenshot/rosgraph.png)
 
 ## Planning and Excecution sample
 `rosrun moveit_trobo_commander command.py`
