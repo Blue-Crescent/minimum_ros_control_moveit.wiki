@@ -15,7 +15,7 @@ This is my ROS study repository for ros_control + MoveIt! for RealRobot implemen
 ## Host PC
 `git clone https://github.com/Blue-Crescent/minimum_ros_control_moveit.git`
 
-`catkinmake`
+`catkin_make`
 
 `export ROS_IP=192.168.179.9`
 
@@ -27,7 +27,7 @@ This is my ROS study repository for ros_control + MoveIt! for RealRobot implemen
 ## Remote Robot with tiny CPU
 `git clone https://github.com/Blue-Crescent/minimum_ros_control_moveit.git`
 
-`catkinmake`
+`catkin_make`
 
 `export ROS_IP=192.168.179.27`
 
